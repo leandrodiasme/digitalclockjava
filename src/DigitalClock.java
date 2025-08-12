@@ -25,7 +25,6 @@ public class DigitalClock extends Application{
             labelTime.setText(LocalDateTime.now().format(formatter));
         });
 
-
         // Creation of update keyframe
         KeyFrame updateKeyFrame = new KeyFrame(Duration.seconds(1));
 
